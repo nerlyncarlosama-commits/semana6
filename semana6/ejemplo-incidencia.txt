@@ -1,0 +1,4 @@
+{
+  "tipo": "Iluminacion publica",
+  "descripcion": "La lampara del parque principal no funciona"
+}

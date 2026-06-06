@@ -1,0 +1,9 @@
+Es importante que las plataformas reciban reportes estructurados porque:
+1. Permiten organizar la informacion eficientemente
+2. Facilitan priorizar emergencias
+3. Automatizan la clasificacion de reportes
+4. Agilizan la respuesta de las autoridades
+5. Permiten generar estadisticas utiles
+6. Dan seguimiento a cada caso
+7. Reducen errores humanos
+8. Mejoran la calidad de vida de los ciudadanos
